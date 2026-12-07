@@ -1,1 +1,47 @@
+1. What is Java? Explain the history of Java.
+Answer:
+Java is a high-level, object-oriented, platform-independent programming language. It is used to develop web applications, desktop applications, mobile applications, and enterprise software.
+History of Java:
+Java was developed by James Gosling and his team at Sun Microsystems.
+The development started in 1991.
+Initially, Java was called Oak.
+Later, it was renamed Java in 1995.
+Sun Microsystems officially released Java in 1995.
+In 2010, Oracle Corporation acquired Sun Microsystems and became the owner of Java.
+Java follows the principle of Write Once, Run Anywhere (WORA)
 
+
+2. Explain any five important features of Java.
+Answer:
+Simple: Java has easy-to-understand syntax and removes complex features like pointers.
+Object-Oriented: Java is based on classes and objects. It supports inheritance, polymorphism, encapsulation, and abstraction.
+Platform Independent: Java programs can run on different operating systems using JVM.
+Secure: Java provides security features such as bytecode verification and avoids direct pointer manipulation.
+Robust: Java provides exception handling and automatic memory management through garbage collection.
+
+Other features include:
+Multithreading
+Portable
+High Performance (with JIT compilation)
+Distributed
+Dynamic
+
+
+What is the difference between JDK, JRE, and JVM?
+Answer:
+JDK (Java Development Kit): It is a software development kit used to develop, compile, and run Java programs.
+JRE (Java Runtime Environment): It provides the environment required to run Java applications.
+JVM (Java Virtual Machine): It executes Java bytecode and makes Java platform independent.
+
+
+List at least five real-world applications of Java.
+Answer:
+Java is used in many real-world applications:
+Banking Applications: Used for banking transactions and online banking systems.
+Android Applications: Used in Android application development.
+Web Applications: Used to develop websites and web applications.
+Enterprise Applications: Used in large-scale business applications.
+E-commerce Applications: Used in online shopping platforms.
+Desktop Applications: Used to develop desktop software.
+Cloud Applications: Used in cloud-based services.
+Examples: Banking software, enterprise systems, Android apps, and online shopping applications.
