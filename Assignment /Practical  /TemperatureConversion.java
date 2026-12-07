@@ -6,3 +6,4 @@ System.out.println("celcius:"+celcius);
 System.out.println("Fahrenheit:"+fahrenheit);
 }
 }
+ 
