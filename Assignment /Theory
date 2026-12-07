@@ -27,14 +27,14 @@ Distributed
 Dynamic
 
 
-What is the difference between JDK, JRE, and JVM?
+3. What is the difference between JDK, JRE, and JVM?
 Answer:
 JDK (Java Development Kit): It is a software development kit used to develop, compile, and run Java programs.
 JRE (Java Runtime Environment): It provides the environment required to run Java applications.
 JVM (Java Virtual Machine): It executes Java bytecode and makes Java platform independent.
 
 
-List at least five real-world applications of Java.
+4. List at least five real-world applications of Java.
 Answer:
 Java is used in many real-world applications:
 Banking Applications: Used for banking transactions and online banking systems.
@@ -45,3 +45,129 @@ E-commerce Applications: Used in online shopping platforms.
 Desktop Applications: Used to develop desktop software.
 Cloud Applications: Used in cloud-based services.
 Examples: Banking software, enterprise systems, Android apps, and online shopping applications.
+
+
+5 .Explain the steps involved in installing Java on a computer.
+Answer:
+Steps to install Java:open the official Oracle website: https://www.oracle.com/java/technologies/downloads/
+Select the appropriate JDK version for your operating system.
+Download the JDK installer.
+Run the installer.
+Follow the installation instructions.
+Complete the installation.
+Set the JAVA_HOME environment variable.
+Add the JDK bin folder to the PATH variable.
+Open Command Prompt.
+Verify the installation using:
+java -version
+javac -version
+If both commands display the installed version, Java is installed successfully.
+
+
+6.What is the purpose of setting the PATH and JAVA_HOME environment variables?
+Answer:
+PATH:
+PATH is an environment variable.
+It helps the operating system find Java commands from any directory.
+It allows us to execute java and javac commands from Command Prompt.
+JAVA_HOME:
+JAVA_HOME stores the installation location of the JDK.
+It helps development tools such as Eclipse, Maven, and Tomcat identify the Java installation.
+
+
+7.Explain the basic structure of a Java program.
+Answer:
+A basic Java program contains the following parts:
+Documentation section (comments).
+Package declaration (optional).
+Import statements (optional).
+Class declaration.
+Main method.
+Statements or program logic.
+Example:
+public class HelloJava {
+
+    public static void main(String[] args) {
+
+        System.out.println("Hello Java");
+
+    }
+}
+Explanation:
+public: Access modifier.
+class: Used to declare a class.
+HelloJava: Class name.
+main(): Starting point of program execution.
+String[] args: Accepts command-line arguments.
+System.out.println(): Displays output on the screen.
+
+
+8. What is the difference between compilation and execution in Java?
+Answer:
+Compilation:
+Compilation converts Java source code into bytecode.
+It is performed by the Java compiler (javac).
+The output is a .class file.
+Execution:
+Execution runs the compiled bytecode.
+It is performed by the JVM.
+The output is displayed on the screen.
+Example:
+javac HelloJava.java
+java HelloJava
+
+
+9.What are variables in Java? Explain with examples.
+Answer:
+A variable is a named memory location used to store data in a program.
+Syntax:dataType variableName = value;
+Example:
+public class VariableExample {
+    public static void main(String[] args) {
+
+        int age = 24;
+        String name = "Rahul";
+        double salary = 25000.50;
+
+        System.out.println(age);
+        System.out.println(name);
+        System.out.println(salary);
+    }
+}
+
+
+Types of variables in Java:
+Local Variable
+Instance Variable
+Static Variable
+
+
+10.Explain primitive and non-primitive data types in Java.
+Answer:
+Java data types are divided into two categories.
+1. Primitive Data Types
+Primitive data types are predefined data types that store simple values.
+Java has eight primitive data types:
+Data type Example
+byte byte a = 10;
+short short b = 100;
+int int c = 500;
+long long d = 10000L;
+float float e = 10.5f;
+double double f = 20.55;
+char char g = 'A';
+boolean boolean h = true;
+
+2. Non-Primitive Data Types
+Non-primitive data types are used to store references to objects.
+Examples:
+String
+Array
+Class
+Interface
+Object
+Example:
+String name = "Java";
+int[] numbers = {10, 20, 30};
+
+
