@@ -15,3 +15,5 @@ System.out.println("Character:"+grade);
 System.out.println("Boolean:"+isPassed);
 System.out.println("String:"+name);
 System.out.println("long:"+mobileNumber);
+}
+}
